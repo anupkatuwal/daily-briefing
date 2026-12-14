@@ -36,9 +36,9 @@ jobs:
             echo "Started past 01:15 UTC (GitHub delay) — running immediately"
           fi
 
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.11'
           cache: 'pip'
